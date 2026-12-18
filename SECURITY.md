@@ -30,4 +30,4 @@ We will publicly thank you once the security vulnerability has been fixed. To av
 
 The vulnerability will not be disclosed until IvorySQL releases a patch for it.
 
-The details of the vulnerability, for example, exploits code, will not be disclosed.
+The details of the vulnerability, for example, exploit code, will not be disclosed.
